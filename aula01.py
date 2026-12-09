@@ -14,9 +14,9 @@ print(f"{quantidade_produto} x {nome_produto} = R$ {total_produto:.2f}")
 """1.2 Um sistema guardou a nota "8,5" com vírgula.
  Converta para float e some 1 ponto."""
 
-nota_produto = "7,5"
-nota_produto = float(nota_produto.replace(",", ".")) + 1
-print(nota_produto)
+nota = "8,5"
+nota = float(nota.replace(",", ".")) + 1
+print(nota)
 
 # %%
 """1.3 Dado um total de 135 minutos de vídeo, 
